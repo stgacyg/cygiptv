@@ -11466,22 +11466,19 @@
 	<channel id="北京卫视">
 		<display-name lang="zh">北京卫视</display-name>
 	</channel>
-	<programme channel="北京卫视" start="20261219002900 +0800" stop="20261219013200 +0800">
+	<programme channel="北京卫视" start="20261219002800 +0800" stop="20261219013100 +0800">
 		<title lang="zh">养生堂</title>
 	</programme>
-	<programme channel="北京卫视" start="20261219013200 +0800" stop="20261219023000 +0800">
-		<title lang="zh">当代修复志</title>
+	<programme channel="北京卫视" start="20261219013100 +0800" stop="20261219023100 +0800">
+		<title lang="zh">4K里的中国</title>
 	</programme>
-	<programme channel="北京卫视" start="20261219023000 +0800" stop="20261219031300 +0800">
-		<title lang="zh">档案纯享版(200)</title>
+	<programme channel="北京卫视" start="20261219023100 +0800" stop="20261219031400 +0800">
+		<title lang="zh">档案</title>
 	</programme>
-	<programme channel="北京卫视" start="20261219031300 +0800" stop="20261219040000 +0800">
-		<title lang="zh">档案纯享版(12)</title>
+	<programme channel="北京卫视" start="20261219031400 +0800" stop="20261219040300 +0800">
+		<title lang="zh">档案</title>
 	</programme>
-	<programme channel="北京卫视" start="20261219040000 +0800" stop="20261219040400 +0800">
-		<title lang="zh">2025最美北京我的家:古都,新城</title>
-	</programme>
-	<programme channel="北京卫视" start="20261219040400 +0800" stop="20261219044700 +0800">
+	<programme channel="北京卫视" start="20261219040300 +0800" stop="20261219044700 +0800">
 		<title lang="zh">今生有你(26)</title>
 	</programme>
 	<programme channel="北京卫视" start="20261219044700 +0800" stop="20261219053000 +0800">
@@ -11494,12 +11491,9 @@
 		<title lang="zh">养生堂</title>
 	</programme>
 	<programme channel="北京卫视" start="20261219065200 +0800" stop="20261219070000 +0800">
-		<title lang="zh">国宝时刻2(3)</title>
+		<title lang="zh">国宝时刻2</title>
 	</programme>
-	<programme channel="北京卫视" start="20261219070000 +0800" stop="20261219070100 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="北京卫视" start="20261219070100 +0800" stop="20261219083200 +0800">
+	<programme channel="北京卫视" start="20261219070000 +0800" stop="20261219083200 +0800">
 		<title lang="zh">北京您早</title>
 	</programme>
 	<programme channel="北京卫视" start="20261219083200 +0800" stop="20261219090200 +0800">
@@ -16590,6 +16584,27 @@
 	<programme channel="咪咕综合体育" start="20261219101000 +0800" stop="20261219115000 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第10轮 山西汾酒-北京首钢</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261219120000 +0800" stop="20261219120500 +0800">
+		<title lang="zh">睛彩AI速报</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219121000 +0800" stop="20261219125500 +0800">
+		<title lang="zh">英超精华-26/27赛季英超第5轮</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219130000 +0800" stop="20261219144000 +0800">
+		<title lang="zh">足球世界-26/27赛季 西甲 第13轮 巴塞罗那-比利亚雷亚尔</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219144500 +0800" stop="20261219162000 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第8轮 辽宁本钢-广州智都集团</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219162000 +0800" stop="20261219162500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219162500 +0800" stop="20261219165000 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219165500 +0800" stop="20261219183500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第11轮 上海久事-山西汾酒</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16622,6 +16637,21 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261219095500 +0800" stop="20261219113500 +0800">
 		<title lang="zh">国球荣耀-2026WTT香港总决赛 精彩回顾4</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219113500 +0800" stop="20261219115000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219120000 +0800" stop="20261219144000 +0800">
+		<title lang="zh">一杆定音-2026斯诺克英锦赛 决赛第一阶段 特鲁姆普-吴宜泽</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219145000 +0800" stop="20261219163000 +0800">
+		<title lang="zh">谁羽争锋-2026BWF世界巡回赛总决赛 精彩回顾4</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219163000 +0800" stop="20261219164000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219164000 +0800" stop="20261219175500 +0800">
+		<title lang="zh">国球荣耀-2026国际乒联混合团体世界杯 小组循环赛 中国-新加坡</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -19852,13 +19882,13 @@
 		<title lang="zh">海底小纵队中国之旅2(16)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219084400 +0800" stop="20261219094400 +0800">
-		<title lang="zh">花开如梦精编版(10)</title>
+		<title lang="zh">海豚万家剧场:花开如梦(10)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219094400 +0800" stop="20261219102600 +0800">
 		<title lang="zh">美食每刻(56)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219102600 +0800" stop="20261219111800 +0800">
-		<title lang="zh">花开如梦精编版(11)</title>
+		<title lang="zh">海豚万家剧场:花开如梦(11)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219111800 +0800" stop="20261219114500 +0800">
 		<title lang="zh">国宝时刻第二季(3)</title>
@@ -19870,16 +19900,16 @@
 		<title lang="zh">美食每刻(56)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219142700 +0800" stop="20261219151800 +0800">
-		<title lang="zh">都挺好精编版(21)</title>
+		<title lang="zh">真情剧场:都挺好精编版(21)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219151800 +0800" stop="20261219161600 +0800">
-		<title lang="zh">都挺好精编版(22)</title>
+		<title lang="zh">真情剧场:都挺好精编版(22)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219161600 +0800" stop="20261219171300 +0800">
-		<title lang="zh">都挺好精编版(23)</title>
+		<title lang="zh">真情剧场:都挺好精编版(23)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219171300 +0800" stop="20261219180000 +0800">
-		<title lang="zh">都挺好精编版(24)</title>
+		<title lang="zh">真情剧场:都挺好精编版(24)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219180000 +0800" stop="20261219183000 +0800">
 		<title lang="zh">每日新闻报</title>
@@ -19921,16 +19951,16 @@
 		<title lang="zh">美食每刻(56)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219142700 +0800" stop="20261219151800 +0800">
-		<title lang="zh">都挺好精编版(21)</title>
+		<title lang="zh">真情剧场:都挺好精编版(21)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219151800 +0800" stop="20261219161600 +0800">
-		<title lang="zh">都挺好精编版(22)</title>
+		<title lang="zh">真情剧场:都挺好精编版(22)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219161600 +0800" stop="20261219171300 +0800">
-		<title lang="zh">都挺好精编版(23)</title>
+		<title lang="zh">真情剧场:都挺好精编版(23)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219171300 +0800" stop="20261219180000 +0800">
-		<title lang="zh">都挺好精编版(24)</title>
+		<title lang="zh">真情剧场:都挺好精编版(24)</title>
 	</programme>
 	<programme channel="安徽卫视" start="20261219180000 +0800" stop="20261219183000 +0800">
 		<title lang="zh">每日新闻报</title>
@@ -55941,6 +55971,21 @@
 	<programme channel="newtv超级综艺" start="20261219101100 +0800" stop="20261219112800 +0800">
 		<title lang="zh">你好时光 第二季</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261219112800 +0800" stop="20261219122800 +0800">
+		<title lang="zh">跟着春晚游中国</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261219122800 +0800" stop="20261219134500 +0800">
+		<title lang="zh">开门大吉</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261219134500 +0800" stop="20261219150200 +0800">
+		<title lang="zh">越战越勇</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261219150200 +0800" stop="20261219163200 +0800">
+		<title lang="zh">味你而来拾鲜季</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261219163200 +0800" stop="20261219170800 +0800">
+		<title lang="zh">诗酒又一春</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -55974,6 +56019,27 @@
 	<programme channel="newtv超级体育" start="20261219085000 +0800" stop="20261219113000 +0800">
 		<title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛(火箭-灰熊)</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261219113000 +0800" stop="20261219120000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第15轮集锦</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219120000 +0800" stop="20261219123500 +0800">
+		<title lang="zh">体坛快讯</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219123500 +0800" stop="20261219125800 +0800">
+		<title lang="zh">艺术里的奥林匹克</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219125800 +0800" stop="20261219143000 +0800">
+		<title lang="zh">2026/2027德国足球甲级联赛-第13轮（ 不来梅—勒沃库森 ）</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219143000 +0800" stop="20261219153100 +0800">
+		<title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 2</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219153100 +0800" stop="20261219170000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第15轮 山西汾酒—长白山恩都里</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219170000 +0800" stop="20261219180000 +0800">
+		<title lang="zh">健康舞起来-首届CMG广场舞大赛-9</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56000,6 +56066,15 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261219101900 +0800" stop="20261219122200 +0800">
 		<title lang="zh">反抗军</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261219122200 +0800" stop="20261219140400 +0800">
+		<title lang="zh">养蜂人</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261219140400 +0800" stop="20261219153600 +0800">
+		<title lang="zh">深入敌后：危险营救</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261219153600 +0800" stop="20261219171700 +0800">
+		<title lang="zh">红番区</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56045,6 +56120,33 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261219102900 +0800" stop="20261219111600 +0800">
 		<title lang="zh">37_问心2</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219111600 +0800" stop="20261219120200 +0800">
+		<title lang="zh">38_问心2</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219120200 +0800" stop="20261219124800 +0800">
+		<title lang="zh">39_问心2</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219124800 +0800" stop="20261219133000 +0800">
+		<title lang="zh">06_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219133000 +0800" stop="20261219141100 +0800">
+		<title lang="zh">07_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219141100 +0800" stop="20261219145300 +0800">
+		<title lang="zh">08_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219145300 +0800" stop="20261219153400 +0800">
+		<title lang="zh">09_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219153400 +0800" stop="20261219161700 +0800">
+		<title lang="zh">27_黑白森林</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219161700 +0800" stop="20261219170100 +0800">
+		<title lang="zh">28_黑白森林</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219170100 +0800" stop="20261219174700 +0800">
+		<title lang="zh">01_大决战</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56645,6 +56747,33 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261219104600 +0800" stop="20261219113100 +0800">
 		<title lang="zh">20_血刃</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219113100 +0800" stop="20261219121600 +0800">
+		<title lang="zh">15_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219121600 +0800" stop="20261219130100 +0800">
+		<title lang="zh">德国进口戴维森NOSpro45000复合粉-渠道（右）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219130100 +0800" stop="20261219134700 +0800">
+		<title lang="zh">16_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219134700 +0800" stop="20261219141700 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219141700 +0800" stop="20261219150200 +0800">
+		<title lang="zh">17_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219150200 +0800" stop="20261219153200 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219153200 +0800" stop="20261219161700 +0800">
+		<title lang="zh">18_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219161700 +0800" stop="20261219165200 +0800">
+		<title lang="zh">美国云杉新一代强力PPC结节通-渠道（右）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219165200 +0800" stop="20261219173800 +0800">
+		<title lang="zh">19_潜行者</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
